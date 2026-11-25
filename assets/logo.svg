@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <radialGradient id="obsidianGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1E2328" />
+      <stop offset="70%" stop-color="#121518" />
+      <stop offset="100%" stop-color="#0B0D0E" />
+    </radialGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EBDDAF" />
+      <stop offset="50%" stop-color="#C5A059" />
+      <stop offset="100%" stop-color="#8A672C" />
+    </linearGradient>
+    <filter id="goldGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Outer Ring -->
+  <circle cx="128" cy="128" r="122" fill="url(#obsidianGrad)" stroke="url(#goldGrad)" stroke-width="4" />
+  <circle cx="128" cy="128" r="114" fill="none" stroke="url(#goldGrad)" stroke-width="1.5" stroke-dasharray="4 3" opacity="0.6" />
+
+  <!-- Central Angkor Wat Silhouette Motif -->
+  <g fill="url(#goldGrad)" filter="url(#goldGlow)">
+    <!-- Central Tower / Spire -->
+    <path d="M128 52 L134 78 L122 78 Z" />
+    <path d="M128 78 L137 110 L119 110 Z" />
+    <rect x="120" y="110" width="16" height="34" rx="1" />
+
+    <!-- Left Flanking Tower -->
+    <path d="M96 74 L101 92 L91 92 Z" />
+    <path d="M96 92 L103 116 L89 116 Z" />
+    <rect x="90" y="116" width="12" height="28" rx="1" />
+
+    <!-- Right Flanking Tower -->
+    <path d="M160 74 L165 92 L155 92 Z" />
+    <path d="M160 92 L167 116 L153 116 Z" />
+    <rect x="154" y="116" width="12" height="28" rx="1" />
+
+    <!-- Far Left Turret -->
+    <path d="M72 96 L76 112 L68 112 Z" />
+    <rect x="69" y="112" width="6" height="32" rx="1" />
+
+    <!-- Far Right Turret -->
+    <path d="M184 96 L188 112 L180 112 Z" />
+    <rect x="181" y="112" width="6" height="32" rx="1" />
+
+    <!-- Base Terrace and Gallery Steps -->
+    <rect x="62" y="142" width="132" height="8" rx="1" />
+    <rect x="52" y="150" width="152" height="6" rx="1" />
+    
+    <!-- Lotus Petal Base -->
+    <path d="M128 178 C98 178 82 162 82 162 C94 168 110 172 128 172 C146 172 162 168 174 162 C174 162 158 178 128 178 Z" />
+    <path d="M128 188 C88 188 70 168 70 168 C88 176 108 180 128 180 C148 180 168 176 186 168 C186 168 168 188 128 188 Z" opacity="0.8" />
+  </g>
+
+  <!-- Typography Curved or Monogram -->
+  <text x="128" y="214" font-family="'Cinzel', Georgia, serif" font-size="11" font-weight="700" fill="url(#goldGrad)" text-anchor="middle" letter-spacing="4">
+    GRAND ANGKOR
+  </text>
+  <text x="128" y="228" font-family="'Plus Jakarta Sans', sans-serif" font-size="7.5" font-weight="500" fill="#DFC682" text-anchor="middle" letter-spacing="2">
+    SIEM REAP • CAMBODIA
+  </text>
+</svg>
